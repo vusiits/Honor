@@ -1,6 +1,6 @@
 # Honor
 
-## Call Recorder 5.16
+## Call Recorder 5.17
 
 Call Recorder for Android uses Shizuku to manage automatic call recording after a call is answered.
 
