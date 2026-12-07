@@ -18,12 +18,12 @@ Captured in the app on an Android emulator with a synthetic audio sample.
 
 ### Main screen
 
-<img src="docs/screenshots/main-screen.png" alt="Main screen" width="270">
+<img src="https://github.com/vusiits/Honor/blob/779eca681d64938d1538368285a4f8c5204d895f/docs/screenshots/main-screen.png?raw=true" alt="Main screen" width="270">
 
 ### Recording quality menu
 
-<img src="docs/screenshots/recording-quality.png" alt="Recording quality menu" width="270">
+<img src="https://github.com/vusiits/Honor/blob/779eca681d64938d1538368285a4f8c5204d895f/docs/screenshots/recording-quality.png?raw=true" alt="Recording quality menu" width="270">
 
 ### Built-in player
 
-<img src="docs/screenshots/built-in-player.png" alt="Built-in player" width="270">
+<img src="https://github.com/vusiits/Honor/blob/779eca681d64938d1538368285a4f8c5204d895f/docs/screenshots/built-in-player.png?raw=true" alt="Built-in player" width="270">
