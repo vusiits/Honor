@@ -21,12 +21,12 @@ Captured in the app on an Android emulator with a synthetic audio sample.
 
 ### Main screen
 
-![Main screen](docs/screenshots/main-screen.png)
+<img src="docs/screenshots/main-screen.png" alt="Main screen" width="270">
 
 ### Recording quality menu
 
-![Recording quality menu](docs/screenshots/recording-quality.png)
+<img src="docs/screenshots/recording-quality.png" alt="Recording quality menu" width="270">
 
 ### Built-in player
 
-![Built-in player](docs/screenshots/built-in-player.png)
+<img src="docs/screenshots/built-in-player.png" alt="Built-in player" width="270">
