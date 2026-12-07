@@ -13,10 +13,6 @@ Tested on Honor Magic6 Pro. Recording behavior may vary by device and firmware. 
 
 ## Download
 
-[Call Recorder 5.15 release](https://github.com/vusiits/Honor/releases/tag/v5.15)
-
-[CallRecorder-Shizuku-5.15.apk](https://github.com/vusiits/Honor/releases/download/v5.15/CallRecorder-Shizuku-5.15.apk)
-
 SHA-256: `39dfbf86e4474a0daabfc7f104d58be204d79d26c587cb98547b55ed0970193b`
 
 ## Screenshots
