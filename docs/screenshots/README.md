@@ -1,10 +1,14 @@
-# Call Recorder 5.15 screenshots
+# Call Recorder 9.6 screenshots
 
-Captured in the app on an Android emulator with a synthetic audio sample.
+Captured on Honor Magic6 Pro. Recording names are pixelated for privacy.
 
 ## Main screen
 
 ![Main screen](main-screen.png)
+
+## More menu
+
+![More menu](more-menu.png)
 
 ## Recording quality menu
 
@@ -13,4 +17,3 @@ Captured in the app on an Android emulator with a synthetic audio sample.
 ## Built-in player
 
 ![Built-in player](built-in-player.png)
-

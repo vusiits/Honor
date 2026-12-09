@@ -1,6 +1,6 @@
 # Honor
 
-## Call Recorder 8.5
+## Call Recorder 9.6
 
 Call Recorder for Android uses Shizuku to manage automatic call recording after a call is answered.
 
@@ -9,14 +9,18 @@ Call Recorder for Android uses Shizuku to manage automatic call recording after 
 - Turn on Recording gain to even out voice loudness, reduce bass and soften hiss in new recordings.
 - Optionally record VoIP calls (tested with WhatsApp): both voices in one file, named after the caller with a "VoIP" suffix. Off by default; the other party's consent may be required.
 - Show a record button (tap to pause or resume) and the caller photo on the call screen. Both can be turned off in the More menu.
-- Browse saved recordings and play them in the built-in player.
+- Browse saved recordings and play them in a mini player that expands inside the list: play/pause, seek on the waveform, and it closes when you scroll away.
+- Stereo recordings are mixed to mono during playback, so both voices are heard in both ears. The saved file stays stereo.
+- The More menu and the recording quality list expand smoothly under their buttons.
 - The APK includes English, Russian, and Latvian. English is the default.
 
 Tested on Honor Magic6 Pro. Recording behavior may vary by device and firmware. Start Shizuku and grant Call Recorder access before enabling recording.
 
+**Updating from 8.5 or earlier:** 9.6 is signed with a new key, so uninstall the old version first. Your recordings stay on the phone; app settings and permissions need to be set again.
+
 ## Screenshots
 
-Captured in Call Recorder 8.5 on Honor Magic6 Pro. Recording names are pixelated for privacy.
+Captured in Call Recorder 9.6 on Honor Magic6 Pro. Recording names are pixelated for privacy.
 
 ### Main screen
 
