@@ -16,11 +16,15 @@ Tested on Honor Magic6 Pro. Recording behavior may vary by device and firmware. 
 
 ## Screenshots
 
-Captured in the app on an Android emulator with a synthetic audio sample.
+Captured in Call Recorder 8.5 on Honor Magic6 Pro. Recording names are pixelated for privacy.
 
 ### Main screen
 
 <img src="docs/screenshots/main-screen.png" alt="Main screen" width="270">
+
+### More menu
+
+<img src="docs/screenshots/more-menu.png" alt="More menu" width="270">
 
 ### Recording quality menu
 
