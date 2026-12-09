@@ -1,6 +1,6 @@
 # Honor
 
-## Call Recorder 5.31
+## Call Recorder 8.5
 
 Call Recorder for Android uses Shizuku to manage automatic call recording after a call is answered.
 
@@ -8,6 +8,7 @@ Call Recorder for Android uses Shizuku to manage automatic call recording after 
 - Choose where to save recordings and select a recording quality: AAC (32–160 kbps) or 16-bit WAV (8–48 kHz).
 - Turn on Recording gain to even out voice loudness, reduce bass and soften hiss in new recordings.
 - Optionally record VoIP calls (tested with WhatsApp): both voices in one file, named after the caller with a "VoIP" suffix. Off by default; the other party's consent may be required.
+- Show a record button (tap to pause or resume) and the caller photo on the call screen. Both can be turned off in the More menu.
 - Browse saved recordings and play them in the built-in player.
 - The APK includes English, Russian, and Latvian. English is the default.
 
